@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/c47d0162-3a41-4751-b778-ff9b64e300f1?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # **AERIX**
 
 ![AERIX 3D render](images/aerix-board-render.png)

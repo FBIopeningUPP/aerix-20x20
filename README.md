@@ -42,7 +42,7 @@ i went with solder pads for the esc, receiver and vtx to keep the board small. t
 
 ## bill of materials
 
-[BOM.csv](BOM.csv) is the full list of everything i actually buy for this project: the pcb fabrication, the solder paste stencil, the paste, flux, wick and tape i use to assemble it at home, and every component that goes on the board. it comes to about **$150** including shipping to india.
+[BOM.csv](BOM.csv) is the full list of everything i buy for this project: the pcb fabrication, the solder paste stencil and every component that goes on the board. it comes to about **$107** including shipping to india.
 
 the board is 4 layers and 31 × 31 mm with a 20 × 20 mm mounting pattern, so it goes out as a 4-layer order with ENIG and a 0.12 mm frameless stencil. i place the parts by hand and reflow with hot air, so there is no pcb assembly service in that total.
 

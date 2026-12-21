@@ -38,17 +38,21 @@ i went with solder pads for the esc, receiver and vtx to keep the board small. t
 - [kicad project](hardware/fc-v1/fc-v1.kicad_pro)
 - [gerbers and drill files](hardware/production/fc-v1/fc-v1.zip)
 - [interactive BOM](hardware/production/fc-v1/ibom.html) (download and open in a browser)
+- [bill of materials](BOM.csv)
 
 ## bill of materials
 
-| ref | part | qty |
-| --- | --- | ---: |
-| U1 | RP2354A microcontroller | 1 |
-| U3 | ICM-40609-D gyro | 1 |
-| U4 | W25Q128JVPIQTR flash | 1 |
-| U5 | MP9943GQ-Z 5 V regulator | 1 |
-| J1 | USB4105-GF-A USB-C port | 1 |
-| LED10–LED17 | WS2812B-2020-V6 RGB LEDs | 8 |
-| U2 | DPS368 barometer (optional) | 1 |
+[BOM.csv](BOM.csv) is the full list of everything i actually buy for this project: the pcb fabrication, the solder paste stencil, the paste, flux, wick and tape i use to assemble it at home, and every component that goes on the board. it comes to about **$150** including shipping to india.
 
-[full parts list with quantities and supplier links](hardware/production/fc-v1/aerix-bom.csv)
+the board is 4 layers and 31 × 31 mm with a 20 × 20 mm mounting pattern, so it goes out as a 4-layer order with ENIG and a 0.12 mm frameless stencil. i place the parts by hand and reflow with hot air, so there is no pcb assembly service in that total.
+
+| main parts | qty |
+| --- | ---: |
+| RP2354A microcontroller (QFN-60) | 1 |
+| ICM-40609-D gyro + accelerometer (LGA-24) | 1 |
+| W25Q128 16 MB blackbox flash | 1 |
+| MP9943 5 V buck, TLV75533 and LP5907 3.3 V LDOs | 3 |
+| DPS368 barometer (optional) | 1 |
+| WS2812B-2020 RGB LEDs | 8 |
+| USB4105 USB-C receptacle | 1 |
+| 0402 / 0603 / 0805 / 1210 passives | 62 |

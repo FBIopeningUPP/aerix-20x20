@@ -27,7 +27,7 @@ here is the final done thing took a lot of time read a lot datasheet it, as i ha
 ![image.png](https://cdn.hackclub.com/01a1c19e-1fa8-73a1-b466-e5c341fdcd65/image.png)
 ![image.png](https://cdn.hackclub.com/01a1c19e-9838-7bf7-b66b-e19848ead2c4/image.png)
 ![image.png](https://cdn.hackclub.com/01a1c1a0-c0fa-7758-a12b-84399e5330c8/image.png)
-proper layout so i figured out i can place my mcu in middle and the rp2040 in the middle and baro on top and figure out  this layout and place the 5 debug pads so i can use those prongs make a adapter and debug it and all of that and i plan to use openpixel osd 
+proper layout so i figured out i can place my mcu in middle and the rp2354a in the middle and baro on top and figure out  this layout and place the 5 debug pads so i can use those prongs make a adapter and debug it and all of that and i plan to use openpixel osd 
 
 # 2026-11-09: laying out start
 
@@ -40,7 +40,7 @@ proper layout so i figured out i can place my mcu in middle and the rp2040 in th
 ![image.png](https://cdn.hackclub.com/01a1c139-2ccd-7d1e-bcca-de2b7ce00cfc/image.png)
 ![image.png](https://cdn.hackclub.com/01a1c139-516b-7a05-8f7d-127a71100094/image.png)
 
-laying out all the items in the pcb figuring out the best layout how to wire the osd and everything in the pcb and where to place the rp2354 and all the other ic
+laying out all the items in the pcb figuring out the best layout how to wire the osd and everything in the pcb and where to place the rp2354a and all the other ic
 
 switched between a lot of places and all
 

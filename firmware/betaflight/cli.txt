@@ -1,0 +1,11 @@
+# Apply in the Betaflight App CLI after flashing the AERIX-20x20 target.
+# UART0 (TX GPIO0 / RX GPIO1) is the VTX port, UART1 is the ELRS receiver.
+
+feature RX_SERIAL
+set serialrx_provider = CRSF
+feature TELEMETRY
+feature OSD
+feature LED_STRIP
+set dshot_bidir = ON
+set motor_pwm_protocol = DSHOT300
+save

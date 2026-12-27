@@ -1,30 +1,43 @@
 Item Name,Qty,Price (total) (USD),Item link
-"PCB fabrication - 4 layer, 31 x 31 mm, 1.6 mm, blue mask, ENIG, 5 pcs",5,21.10,https://cart.jlcpcb.com/quote
+"PCB fabrication - 4 layer, 31 x 31 mm, 1.6 mm, blue mask, ENIG, 5 pcs",5,21.10,https://jlcpcb.com/
 "Frameless solder paste stencil - 100 x 100 mm, 0.12 mm",1,3.10,https://jlcpcb.com/pcb-stencil
 "Shipping - DHL, PCB + stencil to India",1,25.00,https://jlcpcb.com/help/article/shipping
-"RP2354A - microcontroller, QFN-60 7x7 mm",1,1.19,https://www.lcsc.com/product-detail/microcontrollers-mcu-mpu-soc_raspberry-pi-rp2354a_C41378174.html
+"RP2354A - microcontroller, QFN-60 7x7 mm",1,1.19,https://www.lcsc.com/product-detail/C41378174.html
 "ICM-40609-D - gyro + accelerometer, LGA-24",1,5.54,https://www.mouser.in/en/ProductDetail/TDK-InvenSense/ICM-40609-D
 "W25Q128JVPIQ - 16 MB blackbox flash, WSON-8",1,1.94,https://www.lcsc.com/product-detail/C190862.html
 "MP9943GQ-Z - 5 V 3 A buck, QFN-8",1,3.04,https://www.lcsc.com/product-detail/C477821.html
 "TLV75533PDQNR - 3.3 V LDO, X2SON-4",1,0.25,https://www.lcsc.com/product-detail/C2861882.html
 "LP5907MFX-3.3/NOPB - 3.3 V low-noise LDO, SOT-23-5",1,0.45,https://www.lcsc.com/product-detail/C80670.html
 "DPS368XTSA1 - barometer, LGA-8",1,4.03,https://www.lcsc.com/product-detail/C3232508.html
-TPD2EUSB30ADRTR - USB ESD protection,1,0.20,https://www.lcsc.com/product-detail/C94934.html
+"TPD2EUSB30ADRTR - USB ESD protection, SOT-9X3-3",1,0.20,https://www.lcsc.com/product-detail/C94934.html
 "PMEG4010CEH,115 - 40 V 1 A Schottky, SOD-123F",2,0.15,https://www.lcsc.com/product-detail/C193342.html
-"BAT54WS - 40 V Schottky, SOD-323",1,0.03,https://www.lcsc.com/search?q=BAT54WS
+"BAT54WS - 40 V Schottky, SOD-323",1,0.03,https://www.lcsc.com/product-detail/C3040452.html
 "2N7002BK,215 - N-MOSFET, SOT-23",1,0.05,https://www.lcsc.com/product-detail/C282405.html
 "WS2812B-2020-V6 - addressable RGB LED, 2x2 mm",8,0.96,https://www.lcsc.com/product-detail/C52917434.html
-LTST-C191KRKT - red 0603 status LED,1,0.05,https://www.digikey.in/en/products/result?keywords=LTST-C191KRKT
+"LTST-C191KRKT - red 0603 status LED",1,0.05,https://www.lcsc.com/product-detail/C125099.html
 "ABM10-167-12.000MHZ-T3 - 12 MHz crystal, 2.5x2.0 mm",1,0.70,https://www.digikey.in/en/products/detail/abracon-llc/ABM10-167-12-000MHZ-T3/6140264
 "AOTA-B201610S3R3-101-T - 3.3 uH inductor, 2.0x1.6 mm",1,0.20,https://www.lcsc.com/product-detail/C42411119.html
-"10 uH 1 A inductor, 4x4x1.8 mm (ANR4020)",1,0.15,https://www.lcsc.com/search?q=10uH%204020%20inductor
+"ANR4020T100M - 10 uH 1 A inductor, 4x4x1.8 mm",1,0.15,https://www.lcsc.com/product-detail/C6808085.html
 "USB4105-GF-A - USB-C receptacle, 16P",1,0.80,https://www.digikey.in/en/products/detail/gct/USB4105-GF-A/11198441
-Tactile switch 4.2 x 3.2 x 2.5 mm (BOOT),1,0.10,https://www.lcsc.com/search?q=SMD%20tactile%20switch%204.2x3.2x2.5
-"0402 resistor kit, 1% assorted values",1,12.00,https://www.amazon.in/s?k=0402+resistor+kit+1%25
-"0402 capacitor kit, C0G/X7R assorted (10 pF - 1 uF)",1,12.00,https://www.amazon.in/s?k=0402+capacitor+kit+assorted
-"100 nF 0402 X7R capacitors, 100 pcs strip",1,3.00,https://www.lcsc.com/product-detail/C1525.html
-"2.2 uF 0603 X5R capacitors, 10 pcs",1,2.00,https://www.lcsc.com/search?q=2.2uF%200603%20X5R
-"1 uF 0603 X7R capacitors, 10 pcs",1,2.00,https://www.lcsc.com/product-detail/C15849.html
-"22 uF 0805 X5R capacitors, 10 pcs",1,2.50,https://www.lcsc.com/product-detail/C45783.html
-"10 uF 1210 X7R capacitors, 10 pcs",1,4.00,https://www.lcsc.com/search?q=10uF%201210%2050V%20X7R
-Total Price (USD):,,106.53,
+"LS128C3D-T - tactile switch 4.2 x 3.2 x 2.5 mm (BOOT)",1,0.10,https://www.lcsc.com/product-detail/C962546.html
+"0402 4.7 uF 6.3 V X5R capacitor (C307423) - C1, C11, C12",3,0.03,https://www.lcsc.com/product-detail/C307423.html
+"0402 100 nF 16 V X7R capacitor (C1525) - C9 C10 C13 C14 C18 C20-C24 C42-C49",25,0.25,https://www.lcsc.com/product-detail/C1525.html
+"0402 10 pF 50 V C0G capacitor (C106199) - C15, C16",2,0.02,https://www.lcsc.com/product-detail/C106199.html
+"0402 10 nF 50 V X7R capacitor (C15195) - C19",1,0.01,https://www.lcsc.com/product-detail/C15195.html
+"0603 2.2 uF 10 V X5R capacitor (C23630) - C17 C30-C33",5,0.05,https://www.lcsc.com/product-detail/C23630.html
+"0603 1 uF 50 V X7R capacitor (C29936) - C27",1,0.01,https://www.lcsc.com/product-detail/C29936.html
+"0805 22 uF 10 V X5R capacitor (C29277) - C28, C29",2,0.02,https://www.lcsc.com/product-detail/C29277.html
+"1210 10 uF 50 V X7R capacitor (C138687) - C25, C26",2,0.10,https://www.lcsc.com/product-detail/C138687.html
+"0402 33 ohm 1% resistor (C25105) - R1",1,0.01,https://www.lcsc.com/product-detail/C25105.html
+"0402 1 kohm 1% resistor (C11702) - R2, R3",2,0.02,https://www.lcsc.com/product-detail/C11702.html
+"0402 4.7 kohm 1% resistor (C25900) - R4, R5",2,0.02,https://www.lcsc.com/product-detail/C25900.html
+"0402 1 Mohm 1% resistor (C26083) - R6",1,0.01,https://www.lcsc.com/product-detail/C26083.html
+"0402 52.3 kohm 1% resistor (C26982) - R7",1,0.01,https://www.lcsc.com/product-detail/C26982.html
+"0402 10 kohm 1% resistor (C25744) - R8 R25 R28-R31",6,0.06,https://www.lcsc.com/product-detail/C25744.html
+"0402 20 ohm 1% resistor (C25089) - R9",1,0.01,https://www.lcsc.com/product-detail/C25089.html
+"0402 100 ohm 1% resistor (C25076) - R19",1,0.01,https://www.lcsc.com/product-detail/C25076.html
+"0402 100 kohm 1% resistor (C25741) - R20",1,0.01,https://www.lcsc.com/product-detail/C25741.html
+"0402 5.1 kohm 1% resistor (C25905) - R21, R22",2,0.02,https://www.lcsc.com/product-detail/C25905.html
+"0402 27 ohm 1% resistor (C25100) - R23, R24",2,0.02,https://www.lcsc.com/product-detail/C25100.html
+"0402 330 ohm 1% resistor (C25104) - R32",1,0.01,https://www.lcsc.com/product-detail/C25104.html
+Total Price (USD):,,69.73,

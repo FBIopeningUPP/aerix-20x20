@@ -7834,7 +7834,7 @@
 			(uuid "5ffd40f5-14bb-4c7d-bda5-dfb19667ca22")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../../libs/AERIX20.3dshapes/LGA-8_L2.5-W2.0-P0.65-TR_DPS368.wrl"
+		(model "${KIPRJMOD}/../../libs/AERIX20.3dshapes/LGA-8_L2.5-W2.0-P0.65-TR_DPS368.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8664,7 +8664,7 @@
 			(uuid "3ca514f2-e73e-4c55-a4ab-19442f3332ac")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../../libs/AERIX20.3dshapes/IND-SMD_L2.0-W1.6_AOTA-B201610S3R3-101-T.wrl"
+		(model "${KIPRJMOD}/../../libs/AERIX20.3dshapes/IND-SMD_L2.0-W1.6_AOTA-B201610S3R3-101-T.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9549,7 +9549,7 @@
 			(uuid "58c08be1-e7b5-4dcc-90fa-7377fecb9ee3")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../../libs/AERIX20.3dshapes/CRYSTAL-SMD_4P-L2.5-W2.0-BL.wrl"
+		(model "${KIPRJMOD}/../../libs/AERIX20.3dshapes/CRYSTAL-SMD_4P-L2.5-W2.0-BL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15095,7 +15095,7 @@
 			(uuid "c333893a-8f67-448d-a948-d8bc749818c2")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../../libs/AERIX20.3dshapes/WSON-8_L6.0-W5.0-H0.7-P1.27.wrl"
+		(model "${KIPRJMOD}/../../libs/AERIX20.3dshapes/WSON-8_L6.0-W5.0-H0.7-P1.27.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15666,7 +15666,7 @@
 			(uuid "b9693a3c-08c4-4327-80a4-f242849974d3")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../../libs/AERIX20.3dshapes/SOT-23-3L_L2.9-W1.6-H1.1-LS2.8-P0.95.wrl"
+		(model "${KIPRJMOD}/../../libs/AERIX20.3dshapes/SOT-23-3L_L2.9-W1.6-H1.1-LS2.8-P0.95.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15977,7 +15977,7 @@
 			(uuid "725e52bf-315e-468b-8656-d0e8ef2837da")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../../libs/AERIX20.3dshapes/SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95.wrl"
+		(model "${KIPRJMOD}/../../libs/AERIX20.3dshapes/SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17131,7 +17131,7 @@
 			(uuid "5b541669-81e4-4752-8d3c-3a3512c58e61")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../../libs/AERIX20.3dshapes/X2SON-4_L1.0-W1.0-H0.4-P0.65-TL-EPSLDPRT.wrl"
+		(model "${KIPRJMOD}/../../libs/AERIX20.3dshapes/X2SON-4_L1.0-W1.0-H0.4-P0.65-TL-EPSLDPRT.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18545,7 +18545,7 @@
 			(uuid "ee0bdd1f-2dd5-4484-8631-30c17c03f4e4")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../../libs/AERIX20.3dshapes/LGA-24_L3.0-W3.0-P0.40-TL.wrl"
+		(model "${KIPRJMOD}/../../libs/AERIX20.3dshapes/LGA-24_L3.0-W3.0-P0.40-TL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20033,7 +20033,7 @@
 			(uuid "87e083d3-5b9e-4fb1-8b34-4e3c010e8531")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../../libs/AERIX20.3dshapes/QFN-8_L3.0-W3.0-P0.65-BL.wrl"
+		(model "${KIPRJMOD}/../../libs/AERIX20.3dshapes/QFN-8_L3.0-W3.0-P0.65-BL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20274,7 +20274,7 @@
 			(uuid "735719e1-3ea8-4736-934d-4026863e4900")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../../libs/AERIX20.3dshapes/SOT-9X3-3_L1.0-W0.8-H0.5-LD1.0-P0.35.wrl"
+		(model "${KIPRJMOD}/../../libs/AERIX20.3dshapes/SOT-9X3-3_L1.0-W0.8-H0.5-LD1.0-P0.35.step"
 			(offset
 				(xyz 0 0 0)
 			)
